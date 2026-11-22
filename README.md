@@ -1,4 +1,8 @@
-# AI Engineering Master Workspace
+# AI Engineering Roadmap
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Architecture: LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-orange)](https://github.com/langchain-ai/langgraph)
+[![Status: Active](https://img.shields.io/badge/Status-In%20Active%20Development-success)]()
 
 Welcome to your AI Engineering mastery journey. This workspace is your personal hands-on laboratory, portfolio, and structured progress tracking system based on the comprehensive **BASWE AI Engineering Curriculum**.
 
@@ -28,8 +32,3 @@ As your Senior AI Architect & Mentor, we will follow the **Learn -> Code -> Crit
 
 ---
 
-## 🚀 Getting Started
-
-1. Check your progress and next module in [ROADMAP_TRACKER.md](file:///c:/Users/HP/OneDrive/Desktop/AI-Engineering/ROADMAP_TRACKER.md).
-2. Set up your environment file: `copy .env.example .env` and add any API keys you currently have.
-3. Keep track of code commits in Git as you build each lab and project.
