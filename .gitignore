@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+*.env
+ROADMAP_TRACKER.md
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Data & Models
+data/
+*.parquet
+*.csv
+*.sqlite3
+*.db
+models/
+*.bin
+*.onnx
+*.safetensors
+
+# Tool-specific
+.dvc/cache
+.dvc/tmp
+mlruns/
+.langchain/
+.chroma/
