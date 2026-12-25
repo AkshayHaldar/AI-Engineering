@@ -69,51 +69,51 @@
 
 - [ ] **2.1 Function Calling and Tool Use**
   - *Core Concepts:* JSON Schema tool definitions, Function calling protocols, Schema validation, Multi-turn tool execution loops.
-  - *Resources:* DeepLearning.AI Functions, Tools & Agents with LangChain.
+  - *Resources:* [DeepLearning.AI: Functions, Tools & Agents with LangChain](https://www.deeplearning.ai/courses/functions-tools-agents-langchain).
   - *Hands-on:* Native tool execution loop with API validation.
 
 - [ ] **2.2 Structured Outputs and Validation**
   - *Core Concepts:* Pydantic schema enforcement, Instructor library, Guaranteed JSON mode, Self-healing retry loops on schema violation.
-  - *Resources:* DeepLearning.AI Getting Structured Outputs.
+  - *Resources:* [Structured Outputs & Validation Video](https://youtu.be/3xUW1Do9zOs?si=tP-cEef3QPj40dKb), [DeepLearning.AI: Getting Structured LLM Output](https://www.deeplearning.ai/courses/getting-structured-llm-output).
   - *Hands-on:* Complex nested data extraction with Instructor & Pydantic.
 
 - [ ] **2.3 LLM Applications with Frameworks**
   - *Core Concepts:* LCEL (LangChain Expression Language), LlamaIndex abstractions, composability vs over-abstraction trade-offs.
-  - *Resources:* DeepLearning.AI LangChain for LLM Application Development.
+  - *Resources:* [DeepLearning.AI: Getting Structured LLM Output](https://www.deeplearning.ai/courses/getting-structured-llm-output).
 
 - [ ] **2.4 Agent Fundamentals**
   - *Core Concepts:* ReAct (Reason + Act + Observe) paradigm, Thought-Action-Observation loops, Stopping criteria, Infinite loop guards.
-  - *Resources:* Hugging Face AI Agents Course (Unit 0).
+  - *Resources:* [Agent Fundamentals Video](https://youtu.be/F8NKVhkZZWI?si=ilGkcBfa19zD1eoc), [Hugging Face AI Agents Course (Unit 1)](https://huggingface.co/learn/agents-course/unit1/introduction).
   - *Hands-on:* ReAct agent built from scratch using raw Python.
 
 - [ ] **2.5 Agentic Design Patterns**
   - *Core Concepts:* Reflection, Tool Use, Planning, Multi-agent Collaboration, Routing, Dynamic Dispatch.
-  - *Resources:* DeepLearning.AI Agentic Design Patterns course.
+  - *Resources:* [Agentic Design Patterns Video](https://youtu.be/e2zIr_2JMbE?si=gP2dYMiwcwMJaoq3), [DeepLearning.AI: Agentic AI](https://www.deeplearning.ai/courses/agentic-ai).
   - *Hands-on:* Reflection agent that generates, self-critiques, and refines code output.
 
 - [ ] **2.6 Orchestration with LangGraph**
   - *Core Concepts:* StateGraphs, Nodes, Conditional Edges, Human-in-the-loop checkpoints, Cycle handling, Time travel.
-  - *Resources:* DeepLearning.AI AI Agents in LangGraph.
+  - *Resources:* [Orchestration with LangGraph Video](https://youtu.be/1w5cCXlh7JQ?si=Kr3yPStWkGa12S6-), [DeepLearning.AI: AI Agents in LangGraph](https://www.deeplearning.ai/courses/ai-agents-in-langgraph).
   - *Hands-on:* State machine workflow agent with checkpointing and human approval node.
 
 - [ ] **2.7 Multi-Agent Systems**
   - *Core Concepts:* Hierarchical vs Peer swarms, CrewAI roles/tasks, message passing, handoff protocols.
-  - *Resources:* DeepLearning.AI Multi-AI Agent Systems with CrewAI.
+  - *Resources:* [Multi-Agent Systems Video](https://youtu.be/I90xJlzAUW0?si=84BCPzj5H97-mcjs), [DeepLearning.AI: Multi AI Agent Systems with CrewAI](https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai).
   - *Hands-on:* Multi-agent research & report team (Researcher, Fact-checker, Editor).
 
 - [ ] **2.8 Agent Memory and State**
   - *Core Concepts:* Short-term working memory, Long-term episodic/semantic memory, Session persistence, Zep / Mem0 / LangGraph Persistence.
-  - *Resources:* DeepLearning.AI Long-Term Agentic Memory with LangGraph.
+  - *Resources:* [Agent Memory & State Video](https://youtu.be/e-wBojpJrrQ?si=o2qJqLm1M-xiDfLt), [DeepLearning.AI: Long-Term Agentic Memory with LangGraph](https://www.deeplearning.ai/courses/long-term-agentic-memory-with-langgraph/lesson/a0k5a/baseline-email-assistant).
   - *Hands-on:* Persistent agent with user profile recall across sessions.
 
 - [ ] **2.9 Agentic RAG**
   - *Core Concepts:* Router query engines, Sub-question query planning, Corrective RAG (CRAG), Self-RAG.
-  - *Resources:* DeepLearning.AI Building Agentic RAG with LlamaIndex.
+  - *Resources:* [Agentic RAG Video](https://youtu.be/3ZDeqTIXBPM?si=KZ2nXgVqCb13q_Mg), [DeepLearning.AI: Building Agentic RAG with LlamaIndex](https://www.deeplearning.ai/courses/building-agentic-rag-with-llamaindex).
   - *Hands-on:* Agent that assesses retrieval relevance and autonomously decides when to search web fallback.
 
 - [ ] **2.10 Model Context Protocol (MCP)**
   - *Core Concepts:* Anthropic MCP standard, Server-Client architecture, Resources, Prompts, Tools over stdio & SSE.
-  - *Resources:* Hugging Face MCP Course, Official Anthropic MCP Specs.
+  - *Resources:* [Model Context Protocol (MCP) Video](https://youtu.be/tzrwxLNHtRY?si=i0sj4_F8715DQEc_), [Hugging Face MCP Course (Unit 0)](https://huggingface.co/learn/mcp-course/unit0/introduction).
   - *Hands-on:* Build a custom MCP server exposing local databases or tools.
 
 - [ ] 🚩 **Checkpoint Project 2: Autonomous Enterprise Workflow Agent with LangGraph & MCP**

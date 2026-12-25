@@ -1,18 +1,21 @@
 # Engineering Notes & Architecture Logs
 
-> **Purpose:** Concise, first-principles notes, trade-off analyses, failure-mode postmortems, and interview-ready system designs written alongside hands-on labs.
+Concise, first-principles notes, trade-off analyses, failure-mode postmortems, and system design references written alongside module implementations.
 
 ---
 
-## 📂 Structure
+## Directory Index
 
-| Directory / File | Topic | Status |
-|---|---|---|
-| `backend-from-first-principles/` | Core backend & systems fundamentals | ⬜ Empty |
-| *Planned:* `01-llm-and-rag-notes.md` | BPE quirks, HNSW vs. IVF, RRF math, chunking trade-offs | ⬜ Planned |
+| Path | Scope | Status |
+| :--- | :--- | :--- |
+| `backend-from-first-principles/` | Core backend & distributed systems notes | Empty |
+| *Planned:* `01-llm-and-rag-notes.md` | BPE quirks, HNSW vs. IVF, RRF math, chunking trade-offs | Planned |
 
-## ✍️ Note-Taking Standard
-Keep notes short and concrete:
-1. **Problem & Failure Mode** (what actually breaks in production)
-2. **Mechanism** (how it works under the hood)
-3. **Trade-offs** (latency vs. cost vs. recall/accuracy)
+---
+
+## Documentation Standard
+
+Keep every technical note concise and decision-oriented:
+1. **Failure Mode / Problem:** What breaks in production and why.
+2. **Mechanism:** How the underlying algorithm or protocol behaves.
+3. **Engineering Trade-offs:** Latency vs. cost vs. recall/accuracy bounds.
