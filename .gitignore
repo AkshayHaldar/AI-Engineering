@@ -1,7 +1,6 @@
 # Environment & secrets
 .env
 *.env
-ROADMAP_TRACKER.md
 __pycache__/
 *.py[cod]
 *$py.class
