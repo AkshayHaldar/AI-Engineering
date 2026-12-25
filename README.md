@@ -15,10 +15,10 @@ Full checklist & syllabus: **[ROADMAP_TRACKER.md](./ROADMAP_TRACKER.md)**
 | Module | Focus Area | Progress | Module Guide |
 |---|---|---:|---|
 | `01-llms-and-rag/` | LLM Core, APIs, Vector Search & Production RAG | `0 / 9` | [Module 1 Roadmap](./01-llms-and-rag/README.md) |
-| `02-agents-and-orchestration/` | Function Calling, Structured Outputs, LangGraph & MCP | `0 / 11` | — |
-| `03-llmops-and-eval/` | vLLM, FastAPI, Tracing, Ragas, LLM-as-a-Judge & CI/CD | `0 / 11` | — |
-| `04-safety-and-guardrails/` | OWASP LLM Top 10, Red Teaming, NeMo Guardrails & Governance | `0 / 6` | — |
-| `05-ml-foundations/` | Scikit-Learn Pipelines, Great Expectations, MLflow, DVC & Drift | `0 / 8` | — |
+| `02-agents-and-orchestration/` | Function Calling, Structured Outputs, LangGraph & MCP | `0 / 11` | [Module 2 Roadmap](./02-agents-and-orchestration/README.md) |
+| `03-llmops-and-eval/` | vLLM, FastAPI, Tracing, Ragas, LLM-as-a-Judge & CI/CD | `0 / 11` | [Module 3 Roadmap](./03-llmops-and-eval/README.md) |
+| `04-safety-and-guardrails/` | OWASP LLM Top 10, Red Teaming, NeMo Guardrails & Governance | `0 / 6` | [Module 4 Roadmap](./04-safety-and-guardrails/README.md) |
+| `05-ml-foundations/` | Scikit-Learn Pipelines, Great Expectations, MLflow, DVC & Drift | `0 / 8` | [Module 5 Roadmap](./05-ml-foundations/README.md) |
 
 ---
 
@@ -34,7 +34,7 @@ Full checklist & syllabus: **[ROADMAP_TRACKER.md](./ROADMAP_TRACKER.md)**
 | 1.6 | [Basic RAG](./01-llms-and-rag/06-basic-rag/README.md) | End-to-end Naive RAG in raw Python + failure-mode analysis | ⬜ Not Started |
 | 1.7 | [Document Processing & Chunking](./01-llms-and-rag/07-document-processing-and-chunking/README.md) | Structure-aware recursive/semantic chunker with PDF & table support | ⬜ Not Started |
 | 1.8 | [Advanced Retrieval](./01-llms-and-rag/08-advanced-retrieval/README.md) | Hybrid Search (Dense + BM25), RRF, Query Rewriting & Cross-Encoder Re-ranking | ⬜ Not Started |
-| 🚩 | **Checkpoint Project 1** | Production Multi-Document RAG Engine with Citations & Golden Evals | ⬜ Not Started |
+| 🚩 | **[Checkpoint Project 1](./projects/01-production-rag-engine/README.md)** | Production Multi-Document RAG Engine with Citations & Golden Evals | ⬜ Not Started |
 
 ---
 
@@ -42,13 +42,13 @@ Full checklist & syllabus: **[ROADMAP_TRACKER.md](./ROADMAP_TRACKER.md)**
 
 | Directory | Purpose |
 |---|---|
-| `01-llms-and-rag/` | Hands-on implementations & labs for Module 1 |
-| `02-agents-and-orchestration/` | Autonomous agents, tool use, LangGraph & MCP servers |
-| `03-llmops-and-eval/` | Serving, observability, automated evals & CI/CD gates |
-| `04-safety-and-guardrails/` | Threat models, red-teaming tests & guardrails |
-| `05-ml-foundations/` | Classical ML pipelines, versioning & drift monitoring |
-| `projects/` | End-of-module capstone projects |
-| `notes/` | Architecture notes, trade-off analyses & interview prep |
+| [`01-llms-and-rag/`](./01-llms-and-rag/README.md) | Hands-on implementations & labs for Module 1 |
+| [`02-agents-and-orchestration/`](./02-agents-and-orchestration/README.md) | Autonomous agents, tool use, LangGraph & MCP servers |
+| [`03-llmops-and-eval/`](./03-llmops-and-eval/README.md) | Serving, observability, automated evals & CI/CD gates |
+| [`04-safety-and-guardrails/`](./04-safety-and-guardrails/README.md) | Threat models, red-teaming tests & guardrails |
+| [`05-ml-foundations/`](./05-ml-foundations/README.md) | Classical ML pipelines, versioning & drift monitoring |
+| [`projects/`](./projects/README.md) | End-of-module capstone projects |
+| [`notes/`](./notes/README.md) | Architecture notes, trade-off analyses & interview prep |
 
 ---
 
